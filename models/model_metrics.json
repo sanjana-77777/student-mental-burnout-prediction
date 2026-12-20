@@ -1,0 +1,120 @@
+{
+  "best_model_name": "Logistic Regression (Baseline)",
+  "class_order": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "comparison_table": {
+    "Logistic Regression (Baseline)": {
+      "cv_f1_mean": 0.8165,
+      "cv_f1_std": 0.0033,
+      "test_accuracy": 0.7917,
+      "test_f1_macro": 0.7961,
+      "test_precision_macro": 0.7963,
+      "test_recall_macro": 0.7976
+    },
+    "Random Forest Classifier": {
+      "cv_f1_mean": 0.7192,
+      "cv_f1_std": 0.0228,
+      "test_accuracy": 0.7208,
+      "test_f1_macro": 0.7276,
+      "test_precision_macro": 0.7467,
+      "test_recall_macro": 0.7199
+    },
+    "Gradient Boosting Classifier": {
+      "cv_f1_mean": 0.7335,
+      "cv_f1_std": 0.0332,
+      "test_accuracy": 0.6875,
+      "test_f1_macro": 0.6955,
+      "test_precision_macro": 0.7057,
+      "test_recall_macro": 0.6909
+    }
+  },
+  "test_accuracy": 0.7917,
+  "test_f1_macro": 0.7961,
+  "confusion_matrix": [
+    [
+      62,
+      17,
+      0
+    ],
+    [
+      11,
+      64,
+      14
+    ],
+    [
+      0,
+      8,
+      64
+    ]
+  ],
+  "classification_report": {
+    "Low": {
+      "precision": 0.8493150684931506,
+      "recall": 0.7848101265822784,
+      "f1-score": 0.8157894736842105,
+      "support": 79.0
+    },
+    "Medium": {
+      "precision": 0.7191011235955056,
+      "recall": 0.7191011235955056,
+      "f1-score": 0.7191011235955056,
+      "support": 89.0
+    },
+    "High": {
+      "precision": 0.8205128205128205,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8533333333333334,
+      "support": 72.0
+    },
+    "accuracy": 0.7916666666666666,
+    "macro avg": {
+      "precision": 0.7963096708671588,
+      "recall": 0.7976000463555577,
+      "f1-score": 0.7960746435376832,
+      "support": 240.0
+    },
+    "weighted avg": {
+      "precision": 0.7923867228661748,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7911973684210526,
+      "support": 240.0
+    }
+  },
+  "feature_importances": {
+    "Academic_Pressure": 2.0164,
+    "Sleep_Hours_Per_Day": 1.5723,
+    "Financial_Stress": 1.1978,
+    "Social_Support_High": 0.9431,
+    "Study_Hours_Per_Day": 0.9304,
+    "Social_Support_Low": 0.8991,
+    "Physical_Activity_Hours_Per_Week": 0.7086,
+    "Mental_Health_History_Yes": 0.5914,
+    "Mental_Health_History_No": 0.5902,
+    "Screen_Time_Hours_Per_Day": 0.4593,
+    "Gender_Non-Binary": 0.2227,
+    "Extracurricular_Involvement_Low": 0.1246
+  },
+  "n_train_samples": 960,
+  "n_test_samples": 240,
+  "features": {
+    "numerical": [
+      "Age",
+      "Study_Hours_Per_Day",
+      "Sleep_Hours_Per_Day",
+      "Academic_Pressure",
+      "Financial_Stress",
+      "Physical_Activity_Hours_Per_Week",
+      "Screen_Time_Hours_Per_Day"
+    ],
+    "categorical": [
+      "Gender",
+      "Academic_Level",
+      "Social_Support",
+      "Mental_Health_History",
+      "Extracurricular_Involvement"
+    ]
+  }
+}
